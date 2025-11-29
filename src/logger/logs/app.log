@@ -1,0 +1,8 @@
+[INFO] 2025-11-29T06:18:56.375Z Probando log
+[WARN] 2025-11-29T06:18:56.378Z Probando warn
+[ERROR] 2025-11-29T06:18:56.378Z Probando error
+[TABLE] 2025-11-29T06:18:56.379Z [{"nombre":"camilo","edad":25}]
+[INFO] 2025-11-29T06:19:45.218Z Probando log
+[WARN] 2025-11-29T06:19:45.220Z Probando warn
+[ERROR] 2025-11-29T06:19:45.221Z Probando error
+[TABLE] 2025-11-29T06:19:45.222Z [{"nombre":"camilo","edad":36}]

@@ -14,8 +14,15 @@ export function runMonitor({ intervalMs = 2000, durationMs = 10000 } = {}) {
   }
 
   const id = setInterval(mostrar, intervalMs);
+
   setTimeout(() => {
     clearInterval(id);
     console.log('Monitor finalizado');
   }, durationMs);
 }
+
+// 👉 **IMPORTANTE: llamar la función**
+runMonitor({
+  intervalMs: 1000,   // actualiza cada 1 segundo
+  durationMs: 8000    // dura 8 segundos
+});

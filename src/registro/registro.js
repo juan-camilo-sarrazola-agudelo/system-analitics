@@ -1,10 +1,12 @@
 export function runRegistro() {
   console.time('Tiempo de proceso');
+
   const accesos = [
     { usuario: 'camilo', rol: 'admin', exito: true },
     { usuario: 'vanesa', rol: 'user', exito: false },
     { usuario: 'estiven', rol: 'user', exito: true },
   ];
+
   console.table(accesos);
 
   accesos.forEach(a => {
@@ -15,3 +17,6 @@ export function runRegistro() {
 
   console.timeEnd('Tiempo de proceso');
 }
+
+// 👉 IMPORTANTE: llamar la función para que sí se ejecute
+runRegistro();

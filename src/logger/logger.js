@@ -42,3 +42,9 @@ export const table = (data) => {
   const linea = `[TABLE] ${new Date().toISOString()} ${JSON.stringify(data)}`;
   escribirArchivo(linea);
 };
+
+log("Probando log");
+warn("Probando warn");
+error("Probando error");
+table([{ nombre: "camilo", edad: 36 }]);
+
